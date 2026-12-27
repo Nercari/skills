@@ -8,7 +8,7 @@
 ## Fragile files
 - `metaprompter/scripts/validate_metaprompter.py`: it checks frontmatter, references, links and eval cases. A new reference file needs a link from `SKILL.md`.
 - `metaprompter/evals/cases.json`: the validator reads it.
-- `.claude/settings.json`, `.cursor/hooks/merge-gate.mjs`: the merge gate (commit b73b79b). Do not edit.
+- `.claude/settings.json`: the merge gate (commit b73b79b). Do not edit.
 
 ## Tests that must pass
 - `python metaprompter/scripts/validate_metaprompter.py`: 29/29 checks passed (run).
